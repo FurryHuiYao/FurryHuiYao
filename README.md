@@ -25,7 +25,7 @@ APP开发这一块的话……我倒是用过 APP Inventor，不过很多年没�
 
 [点此查看我的 **B站主页** 嗷~](https://space.bilibili.com/3494367553653334)
 
-也许可以来我的[“赛博冰原”](https://furryhuiyao.github.io/FurryHuiYao/)看看？现在处于尝试展示阶段哦
+也许可以来我的[**“赛博冰原”**](https://furryhuiyao.github.io/FurryHuiYao/)看看？现在处于尝试展示阶段哦
 
 现在在和 [**墨兼丹陵**](https://github.com/ZGTeam233) 
 一起学习哦. 我的头像就是他画的呢 (欸嘿~). 
